@@ -1,0 +1,2 @@
+From nginx:alone
+COPY index.html /usr/share/nginx/html/index.html
